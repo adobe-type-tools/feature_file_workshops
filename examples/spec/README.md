@@ -60,8 +60,9 @@ Files are named `{section}-{test_number}.fea` where:
 
 ### Section 5: Glyph Substitution (GSUB) Rules
 
-**5.b - Multiple substitution** (1 test)
+**5.b - Multiple substitution** (2 tests)
 - `5b-1.fea` - Multiple substitution rule
+- `5b-2.fea` - Class-based substitution rules
 
 **5.f.ii - Chaining contextual exceptions** (3 tests)
 - `5fii-1.fea` - Deprecated except statement
