@@ -1,13 +1,13 @@
 {
   "prs": [
     {
-      "number": 2,
-      "title": "Correct keywords for table/feature blocks",
-      "status": "closed",
-      "last_updated": "2026-05-27T08:22:05.418505Z",
-      "spec_url": "pr-2/spec.html",
-      "diff_url": "pr-2/diff.html",
-      "pr_url": "https://github.com/adobe-type-tools/feature_file_workshops/pull/2",
+      "number": 3,
+      "title": "Class-based multiple substitutions",
+      "status": "open",
+      "last_updated": "2026-06-02T08:43:44.740418Z",
+      "spec_url": "pr-3/spec.html",
+      "diff_url": "pr-3/diff.html",
+      "pr_url": "https://github.com/adobe-type-tools/feature_file_workshops/pull/3",
       "repo_url": ""
     }
   ]
