@@ -1,0 +1,11 @@
+lookup test_formatb {
+  substitute [f_i fi] by f i;
+} test_formatb;
+
+lookup test_formatc {
+  substitute  [f_i f_l T_h] by [f f T] [i l h];
+} test_formatc;
+
+lookup test_formatc2 {
+  substitute [f_i f_l] by f [i l];
+} test_formatc2;
